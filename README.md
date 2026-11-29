@@ -1,8 +1,13 @@
 # Xojo-MX711-Load-Cell-10-Kg
-Uses an MX711 module with a 10 Kg maximum mass on a Raspberry Pi
+Uses an MX711 module with a 10 Kg maximum mass on a Raspberry Pi. This also uses the lgpio library and Eugene's lgpio wrapper.
+![](https://github.com/eugenedakin/lgpio-GPIO)
 
+Below is an example of the program reading a load cell with a weight.
 
 ![](https://github.com/eugenedakin/Xojo-MX711-Load-Cell-10-Kg/blob/main/LiveReadingLoadCell.gif)
+
+Here is a picture of the wiring diagram:
+![](https://github.com/eugenedakin/Xojo-MX711-Load-Cell-10-Kg/blob/main/wiringDiagram.png)
 
 The lgpio library can be installed Raspberry Pi OS (28 Feb 2020) and instructions are available at https://github.com/joan2937/lg (updated 2024)
 
